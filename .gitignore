@@ -1,0 +1,42 @@
+# ----------------------------------------------
+# Archivo .gitignore para Proyectos Unity
+# ----------------------------------------------
+
+# --- Carpetas generadas por Unity ---
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+UserSettings/
+MemoryCaptures/
+
+# --- Package Manager Cache (Excluir todo excepto los archivos de manifest/lock) ---
+Packages/*/
+!Packages/manifest.json
+!Packages/packages-lock.json
+
+# --- Plastic SCM ---
+.plastic/
+
+# --- Archivos de IDE (Visual Studio, Rider, etc.) ---
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.pdb
+.vs/
+.idea/
+
+# --- Sistema operativo (Archivos de caché y metadatos) ---
+.DS_Store
+Thumbs.db
+
+# --- Mantener los archivos .meta (¡MUY IMPORTANTE para las referencias de Unity!) ---
+!*.meta

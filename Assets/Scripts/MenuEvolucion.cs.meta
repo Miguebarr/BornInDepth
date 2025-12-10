@@ -1,0 +1,12 @@
+fileFormatVersion: 2
+guid: 54be50a60bad65846b95995980f8e47c
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - elPanel: {fileID: 5725420924389028408, guid: bad8c5829d6b58d41b34e293ce1579df, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
